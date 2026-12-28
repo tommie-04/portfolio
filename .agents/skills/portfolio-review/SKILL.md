@@ -11,6 +11,7 @@ Use the available browser at 390×844 and 1440×900 CSS pixels when possible. Ke
 
 Choose only the relevant checks.
 
+- Photo prototype — Open a photo, scrub the comparison, open and dismiss the sheet, then return twice. Check image alignment, gesture conflicts, reduced motion and local-only content. Skip task replay checks.
 - Task replay — Filter failures, open a step, retry a fixture twice rapidly, verify attempt count, then return. Check focus when a row disappears. Confirm replay labels remain visible.
 - Scroll narrative — Capture start, midpoint and end. Return from end to the same midpoint and compare structural anchors. Test direct chapter navigation, skip, keyboard exit and reduced motion. Do not infer physical trackpad feel from emulation.
 - Three.js exhibit — Test preset views, reset, closest allowed distance, touch escape and poster fallback. Report actual measurements with device and viewport, or mark unmeasured.

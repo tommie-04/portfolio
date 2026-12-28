@@ -28,7 +28,7 @@
 | 6 | 对读两个 ai-demo README，把长提示拆成变量 | 能删掉一条有害约束并说明代价 |
 | 7 | 看 Moon Garden 与 Codrops，改宗门中间帧 | 正反滚动、跳过、减少动态都可用 |
 | 8 | 打开 Material Lab，比较石头干湿；用简单体块试古堡机位 | 单靠黑白轮廓就能辨认主塔和桥 |
-| 9 | 看 Type Field 和 One Page Love，画个人站内容顺序 | 访客首屏能找到后端代表作和源码入口 |
+| 9 | 看 Type Field 和 One Page Love，画个人站内容顺序 | 访客首屏能找到交互代表作和源码入口 |
 | 10 | 用审查 Skill 检查一个练习，填项目记录 | 留下改前改后、失败案例、一次可复现的验证 |
 
 ## 在 Codex 中使用
@@ -42,4 +42,4 @@
 
 在这个目录或其项目子目录可调用 `$portfolio-review`。若会话未发现它，直接让 Codex 读取 `.agents/skills/portfolio-review/SKILL.md`。它只做检查，修复另开一轮。工作区发现规则见 [Codex Skills](https://developers.openai.com/codex/skills/)。
 
-项目题材中「Agent 任务回放」和「古堡环绕沙盘」是便于控制工作量的建议，可换成已有后端项目。所有自写 Prompt 都是起点，效果与性能以实际测试为准。
+当前移动端项目以[纯前端分镜](../projects/mobile/README.md)为准。所有自写 Prompt 都是起点，效果与性能以实际测试为准。
