@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent Island</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193d38;background:#78cece;font:14px system-ui,sans-serif;overflow:hidden}canvas,#tags{position:absolute;inset:0;touch-action:none}canvas{cursor:grab}canvas:active{cursor:grabbing}#tags{pointer-events:none;overflow:hidden}header,nav,footer,aside{position:fixed;z-index:2}header{left:3vw;top:24px}h1{font:italic 800 clamp(29px,3.3vw,52px)/1 Georgia;letter-spacing:-.065em;margin:0 0 7px}small{font-size:11px;letter-spacing:.08em}button,select{border:none;color:inherit;cursor:pointer;font:inherit;background:none;border-radius:14px;padding:10px 13px}button:hover{background:#dfe9db}button:active{scale:.96}button:focus-visible,select:focus-visible{outline:3px solid #f49a44}
+nav,footer,aside,.tag{background:#fffdf4f5;box-shadow:0 6px 24px #14394120,0 1px 4px #163a3222;border:1px solid #ffffffa6;border-radius:21px}nav{right:3vw;top:24px;display:flex;align-items:center}nav button{font-size:20px;min-width:42px}nav button:last-child{font-size:13px}.tag{position:absolute;pointer-events:auto;transform:translate(-50%,-100%);padding:6px 11px;font-size:12px;white-space:nowrap;font-weight:600}.tag:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px}.tag span{font-weight:400;margin-left:7px;color:#4b645f}.tag[aria-pressed=true]{outline:2px solid var(--c)}aside{right:3vw;top:90px;width:min(310px,94vw);padding:20px}aside button{float:right}h2{margin:10px 0}aside p{line-height:1.7;margin-bottom:0}
+header,nav{z-index:4}header{pointer-events:none}header small{font-weight:600}#switch{font-size:13px;border-right:1px solid #cad9d0;border-radius:16px 0 0 16px}
+aside{max-height:calc(100dvh - 115px);overflow:auto}aside ul{padding:0;list-style:none;font-size:12px}aside li{padding:7px 0;border-top:1px solid #dae4dc}#near{background:#245341;color:white;float:none}
+#trace{position:fixed;inset:0;z-index:3;background:#f2f4ec;overflow:auto;padding:100px 5vw 40px}
+#trace article{display:grid;grid-template-columns:2fr 1fr;gap:24px}#rows button{display:grid;width:100%;grid-template-columns:155px 1fr 55px;text-align:left;align-items:center;padding:8px;font-size:12px}
+#rows div{position:relative;height:17px;background:#e1e8de;border-radius:4px}#rows i{position:absolute;inset-block:2px;border-radius:5px}
+#rows div:after{content:'';position:absolute;left:var(--now);top:-8px;bottom:-8px;width:1px;background:#cf6936}
+#rows small{text-align:right}#rows .chosen{background:#d3e4d4}#details{background:#fffef8;padding:24px;border-radius:22px;line-height:1.6}
+#deps button{display:block;padding:5px 0;color:#296f62}#trace p{line-height:1.7}
+@media(max-width:850px){header,nav{top:15px}nav button{padding:6px;min-width:30px}.tag{font-size:11px;padding:4px 6px}.tag span{display:none}#trace article{display:flex;flex-direction:column}aside{bottom:12px;top:auto;max-height:42dvh}header small{font-size:9px}#rows button{grid-template-columns:132px 1fr 48px;font-size:11px;padding:6px 0}#switch{font-size:11px}h1{font-size:23px}}
+@media(max-width:450px){nav{top:60px}.tag{font-size:10px;padding:4px}.tag:before{width:6px;height:6px;margin-right:3px}#trace{padding-top:112px}}
+#ask,#composer,#work,#reply{position:fixed;z-index:2;right:3vw;bottom:max(22px,env(safe-area-inset-bottom));box-shadow:0 8px 32px #15392c36}
+#ask,#submit,#again{background:#174f40;color:#fffdf0;border-radius:28px;font-weight:650;padding:13px 20px}
+#ask:hover,#submit:hover,#again:hover{background:#246a55}
+#composer,#work,#reply{background:#fffdf5fa;width:min(375px,94vw);border-radius:22px;padding:18px}
+#composer{max-height:80dvh;overflow:auto}
+.dismiss{float:right;font-size:18px;padding:0 6px}
+#prompt{display:block;width:100%;font:16px system-ui;color:inherit;resize:none;border:1px solid #9cb7aa;padding:12px;margin:14px 0 7px;border-radius:13px;background:white;outline-color:#23755a}
+#examples button{display:block;text-align:left;font-size:13px;padding:6px;color:#246654}
+#apiFields > div:last-child{display:flex;align-items:center;justify-content:space-between}
+#submit:disabled{opacity:.45;cursor:default}
+#work progress{width:100%;height:6px;accent-color:#267653}
+#stage{margin:8px 0;line-height:1.65}
+#reply{right:auto;bottom:auto;transform:translate(-50%,-100%);max-height:45dvh;overflow:auto;line-height:1.55;border-bottom-left-radius:5px}
+#answer{white-space:pre-line;overflow-wrap:anywhere;margin:10px 0}
+#again{font-size:13px;padding:7px 15px}
+#brief,#details,aside{overflow-wrap:anywhere}
+.tag.active{background:#164e40;color:white;box-shadow:0 0 0 3px #ffe295}
+.tag.active span{color:#f8f2ce}
+body:has(#trace:not([hidden])) #interaction,body:has(aside:not([hidden])) #interaction{display:none}
+@media(max-width:850px){#reply{max-height:36dvh}#work{padding:12px 16px}.tag.active span{display:block;font-size:10px;margin:2px 0 0}}
+#lastRun{position:fixed;right:calc(3vw + 162px);bottom:max(22px,env(safe-area-inset-bottom));background:#fffdf5;z-index:2;padding:13px 18px;border-radius:24px}#traceReplay,#traceAsk{background:#174f40;color:white;margin:6px}#trace #rows button[hidden],#details:empty{display:none}#rows button b{overflow-wrap:anywhere}#replay{margin-right:6px;background:#e7ebd9}#traceTitle{display:block}
+#mode{margin:16px 0 12px;background:#e5eee3;font-size:13px;display:flex;border-radius:16px;padding:4px}
+#mode button{flex:1;padding:9px 4px;font-weight:600}
+#mode button[aria-pressed=true]{background:#174f40;color:#fffdf5}
+#demoFields p{font-size:13px;line-height:1.75;color:#455f54;margin:0 0 10px}
+#examples{margin:0}#examples button{width:100%;padding:12px 5px;border-radius:8px;font-weight:550}
+#examples button+button{border-top:1px solid #e0e6d8}
+#apiFields{font-size:12px;line-height:1.4}
+#apiFields input{margin:3px 0 7px;display:block;background:white;border:1px solid #b5c8bd;border-radius:10px;width:100%;padding:8px;font-size:15px;color:inherit}
+#apiFields p{margin:4px 0;overflow-wrap:anywhere}
+#apiFields #forget{padding:4px 0 8px;text-decoration:underline}
+#apiError{color:#a1321d;font-size:13px;line-height:1.5}
+#traceOut,#traceIn{white-space:pre-wrap}
+#apiFields .credentials{display:flex;align-items:center;gap:6px;border:1px solid #9cb7aa;border-radius:13px;background:#fff;margin:5px 0 10px;padding:4px}
+.credentials:focus-within{outline:2px solid #23755a}
+#provider{padding:8px 4px;background:#e5eee3;font-size:13px;border-radius:9px}
+#apiFields #key{border:0;min-width:0;flex:1;margin:0;padding:7px;outline:none}
+</style>
+<header><h1>Agent Island</h1></header>
+<nav><button id="switch">Trace View ↗</button><button id="minus" aria-label="缩小">−</button><button id="plus" aria-label="放大">+</button><button id="reset">↺ 全岛</button></nav>
+<div id="tags"></div><aside hidden><button id="close" aria-label="关闭">✕</button><small id="station"></small><h2></h2><strong></strong><p></p><ul></ul><button id="near">放大工作区</button></aside>
+<div id="interaction">
+<button id="lastRun" hidden>↻ 重放</button><button id="ask">✦　给小岛派任务</button>
+<form id="composer" hidden><button type="button" id="dismiss" class="dismiss" aria-label="关闭输入框">×</button>
+<b>想让小岛帮你做什么？</b>
+<div id="mode" role="group" aria-label="回答方式">
+<button type="button" id="demoMode" aria-pressed="true">示例演示</button>
+<button type="button" id="apiMode" aria-pressed="false">接入模型 API</button>
+</div>
+<div id="demoFields"><p>以下为预设任务，点击即可观看演示。<br>接入模型 API 后，才能自定义问题。</p><div id="examples"></div></div>
+<div id="apiFields" hidden>
+<textarea id="prompt" aria-label="自定义问题" rows="2" placeholder="输入问题，例如为社区图书馆策划夜读活动"></textarea>
+<div class="credentials">
+<select id="provider" aria-label="模型服务">
+<option value="deepseek">DeepSeek</option>
+<option value="router">OpenRouter</option>
+<option value="custom">自定义</option>
+</select>
+<input id="key" aria-label="API Key" type="password" placeholder="输入 API Key" autocomplete="off" spellcheck="false">
+</div>
+<div id="custom" hidden>
+<label>Base URL<input type="url" id="base" placeholder="https://example.com/v1" autocomplete="off"></label>
+<label>模型 ID<input id="model" placeholder="服务商提供的模型名称" maxlength="128" autocomplete="off"></label>
+</div>
+<p>发送至 <b id="host"></b>，每轮 3–5 次请求。密钥仅在本页使用。</p>
+<button id="forget" type="button">清除密钥</button><div id="apiError" role="alert"></div><div><small id="count" aria-live="polite"></small><button id="submit" disabled>发送 ↗</button></div></div></form>
+<div id="work" hidden><button id="cancel" class="dismiss" aria-label="取消任务">×</button><b id="intent"></b><div id="stage" role="status"></div><progress max="12" value="0" aria-label="任务进度"></progress></div>
+<div id="reply" hidden><button class="dismiss" id="done" aria-label="关闭回复">×</button><b>Rowan · 任务编排　✓ 已完成</b><div role="status" id="answer"></div><button id="replay">↻ 重放</button><button id="again">再问一个</button></div>
+</div>
+<section id="trace" hidden><small id="traceTitle">TRACE</small><button id="traceReplay" hidden>↻ 重放本轮</button><button id="traceAsk">发起任务 ↗</button><h2 id="brief"></h2><article><div id="rows"></div><div id="details"></div></article></section>
+<script>/*bundle*/</script></html>

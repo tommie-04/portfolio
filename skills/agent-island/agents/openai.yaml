@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Island"
+  short_description: "Build a 3D agent island with live task traces"
+  default_prompt: "Use $agent-island to build an interactive 3D town showing how agents collaborate on a task."
