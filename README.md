@@ -39,6 +39,14 @@ https://github.com/tommie-04/portfolio/tree/main/skills/onepage-brand
 
 喜欢这座小岛，也欢迎把它搬到 Mac 桌面上。空闲时，居民会串门、喝茶，风车在花丛边转动。在 Codex 里审核并信任桌宠的 Hooks 后，小岛会跟随工具调用、子任务和本轮结束等事件做出反应。桌宠无需额外的模型 API Key。
 
+Mac 实机截图，来自同一次 Codex 工作会话
+
+| 执行命令 | 工具返回 | 发送回复 |
+| :---: | :---: | :---: |
+| ![执行命令](docs/agent-island-desktop/run.png) | ![工具返回](docs/agent-island-desktop/verify.png) | ![发送回复](docs/agent-island-desktop/reply.png) |
+
+运行 `./install.sh --codex` 后，在 Codex **Settings → Hooks** 或 `/hooks` 中核对并信任小岛的 7 条 `Island --hook` 命令。运行 `./install.sh doctor` 确认全部启用，再开新会话试用。勾选 🏝「跟随会话计划」可查看 Codex 明确列出的步骤与进度。
+
 [前往独立仓库查看预览和安装说明](https://github.com/tommie-04/agent-island-desktop) · [交给 Agent 安装](https://github.com/tommie-04/agent-island-desktop/blob/main/INSTALL_FOR_AGENTS.md)
 
 ### 安装 Agent Island Skill
@@ -86,6 +94,14 @@ Select **给小岛派任务** (Give the island a task) and choose a preset. Try 
 ### [Agent Island Desktop for macOS ↗](https://github.com/tommie-04/agent-island-desktop#english)
 
 Bring the island to your Mac desktop. While the windmill turns, villagers visit their neighbors and take tea breaks. Once you review and trust the app’s hooks in Codex, the characters react to tool calls, subagent activity, and the end of each turn. The companion needs no extra model API key.
+
+Captured on macOS during a live Codex session
+
+| Running a command | Tool returned | Sending a reply |
+| :---: | :---: | :---: |
+| ![Running a command](docs/agent-island-desktop/run.png) | ![Tool returned](docs/agent-island-desktop/verify.png) | ![Sending a reply](docs/agent-island-desktop/reply.png) |
+
+After running `./install.sh --codex` in the desktop repository, review and trust the seven Agent Island hooks in **Settings → Hooks** or `/hooks`. Run `./install.sh doctor`, then start a fresh session. Enable **🏝 → 跟随会话计划** to see explicit Codex plan updates.
 
 [Preview and installation guide](https://github.com/tommie-04/agent-island-desktop#english) · [Ask your agent to install it](https://github.com/tommie-04/agent-island-desktop#ask-your-agent-to-install-it)
 
