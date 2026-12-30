@@ -30,6 +30,12 @@ https://github.com/tommie-04/portfolio/tree/main/skills/onepage-brand
 
 [查看源码与运行说明](projects/agent-island/) · [阅读 Skill](skills/agent-island/SKILL.md)
 
+### [Agent Island Desktop · macOS 桌宠 ↗](https://github.com/tommie-04/agent-island-desktop)
+
+喜欢这座小岛，也欢迎把它搬到 Mac 桌面上。空闲时，居民会串门、喝茶，风车在花丛边转动。接入 Codex 后，小岛会跟随工具调用、子任务和本轮结束等事件做出反应。桌宠无需额外的模型 API Key。
+
+[前往独立仓库查看预览和安装说明](https://github.com/tommie-04/agent-island-desktop) · [交给 Agent 安装](https://github.com/tommie-04/agent-island-desktop/blob/main/INSTALL_FOR_AGENTS.md)
+
 ### 安装 Agent Island Skill
 
 复制下面这段口令，发送给你的 Agent。
