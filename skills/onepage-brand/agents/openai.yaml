@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onepage Brand"
+  short_description: "Build a responsive single-page brand showcase"
+  default_prompt: "Use $onepage-brand to create a one-page website for my brand."

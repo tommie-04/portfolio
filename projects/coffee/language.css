@@ -1,0 +1,14 @@
+/* Lucian UX/UI Prompt #267 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#267 */
+.u267{position:relative;--ux-surface:var(--paper);--ux-surface-2:#3a1c1010;--ux-ink:var(--ink);--ux-line:#36180035;--ux-accent:#bd360d;--ux-shadow-strong:#30100355}
+@media(prefers-color-scheme:dark){.u267{--ux-surface:#38231e;--ux-ink:#fff3d8;--ux-surface-2:#533128;--ux-line:#ffeeda45;--ux-accent:#ffab81;--ux-shadow-strong:#15040088}}
+.u267 .u267-gb{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 9px;border:0;border-radius:10px;background:var(--ux-surface-2);box-shadow:inset 0 0 0 1px var(--ux-line);color:var(--ux-ink);font:inherit;font-size:11px;font-weight:800;cursor:pointer}
+.u267 .u267-gb svg{width:14px;height:14px}
+.u267 .u267-gb:focus-visible,.u267-op:focus-visible{outline:2px solid var(--ux-accent);outline-offset:2px}
+.u267 .u267-dd{position:absolute;right:0;top:36px;width:150px;padding:5px;border-radius:14px;background:var(--ux-surface);box-shadow:0 0 0 1px var(--ux-line),0 16px 34px -14px var(--ux-shadow-strong);transform-origin:90% 0;transform:scale(.9) translateY(-4px);opacity:0;pointer-events:none;transition:transform .25s cubic-bezier(.3,1.5,.5,1),opacity .15s}
+.u267.is-open .u267-dd{transform:none;opacity:1;pointer-events:auto}
+.u267 .u267-op{display:flex;align-items:center;gap:8px;width:100%;height:34px;padding:0 9px;border:0;border-radius:9px;background:none;color:var(--ux-ink);font:inherit;font-size:12px;font-weight:750;cursor:pointer;text-align:left}
+.u267 .u267-op:hover{background:var(--ux-surface-2)}
+.u267 .u267-op em{font-style:normal;font-size:14px}
+.u267 .u267-op svg{margin-left:auto;width:13px;height:13px;color:#16A34A;opacity:0}
+.u267 .u267-op.is-on svg{opacity:1}
+.u267 .u267-op{justify-content:start}.u267 .u267-dd[aria-hidden=true]{visibility:hidden}.u267 .u267-op.is-on svg{color:var(--ux-ink)}

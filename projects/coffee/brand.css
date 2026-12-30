@@ -1,0 +1,128 @@
+:root{--ink:#490f1d;--paper:#faf4e9;--orange:#e6a0ad;--line:#dbcdc1;--type:Georgia,'Times New Roman',serif;--rose:#eba2b8}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+header nav{gap:2.4vw;font-size:14px}
+.logo,.word{transform:none;letter-spacing:normal;-webkit-text-stroke:0}
+.mark{display:block;aspect-ratio:832/384;width:122px}
+.mark .lettering{width:100%;height:100%;stroke:none;display:block}
+.tools{gap:18px}
+#cart{gap:4px;min-height:40px}
+#cart svg{width:21px;height:21px}
+#cart #count{font-weight:400}
+h1,h2,#panel h2,.paper h2{font-family:var(--type);font-weight:400;transform:none;letter-spacing:-.065em;line-height:.96;word-spacing:0}
+h1{font-size:9.2vw;margin:.23em 0}
+h1 em,.story h2 em{font-style:italic;color:inherit}
+h2{font-style:italic;font-size:clamp(54px,6.4vw,130px)}
+h2 span{font-style:normal;letter-spacing:.06em}
+.hero{position:relative;touch-action:pan-y;grid-template-columns:50% 50%}
+.copy{padding:5vw 0 4vw 9vw}
+.label{font-size:11px;letter-spacing:.16em}
+.label i{background:currentColor;clip-path:polygon(50% 0,59% 40%,100% 50%,59% 60%,50% 100%,41% 60%,0 50%,41% 40%);width:16px;height:16px}
+.label i:after{display:none}
+#feature h3{font-size:18px;font-weight:500}
+#feature p{font-size:15px;min-height:2em;margin:8px 0 22px}
+.actions a,.actions button{font-size:14px;font-weight:500;white-space:nowrap}
+.actions a{border:1px solid var(--ink);padding:13px 25px;border-radius:40px}
+.actions a:hover{background:var(--ink);color:var(--paper)}
+.actions button:hover{text-decoration:underline}
+#prev,#next{position:absolute;top:46%;z-index:2;border-color:#490f1d42}
+#prev{left:2vw}#next{right:2vw}
+.controls{margin-top:2.2vw;font-weight:400;letter-spacing:.08em}
+#pos{margin:0}#play{width:35px;height:35px}
+.halo{position:absolute;inset:9% 16% 10% 5%;border-radius:50% 50% 3px 3px / 54% 54% 3px 3px;background:linear-gradient(135deg,#f5d8cc,#d68288),url(assets/grain.svg);background-blend-mode:multiply;outline:1px solid #863e3f59;outline-offset:11px}
+[data-slide=matcha] .halo{background:linear-gradient(140deg,#dce0c7,#a6ad82)}
+[data-slide=orange] .halo{background:linear-gradient(140deg,#ffdeb0,#eb9256)}
+.hero[data-slide] .photo #cover{width:70%;height:83%;top:7%;left:10%;border:0;border-radius:0;object-fit:contain;rotate:calc(7deg + var(--tilt,0deg));filter:drop-shadow(14px 19px 14px #44111a30)}
+.ribbon{clip-path:none;margin:0;background:#4a101d;color:var(--rose)}
+.ribbon div{font:italic 28px/1 Georgia;padding:17px 0}
+#roast{background:#4a101d}
+#roast>div{padding:6vw}
+.story p,.intro{line-height:2;max-width:54em}
+#menu{background:#4a101d;padding-top:4vw}
+.paper{color:#432614}
+.paper .filters button{font-family:var(--print)}
+#drinks .product{min-height:44px;padding:0 2px}
+#drinks strong,#drinks small{margin:0}
+#drinks b{margin-left:auto}
+.grid .thumb,#gear .thumb{border-radius:3px}
+.grid .product strong,.grid .product small{margin-right:0}
+.grid article .product b{font:italic 18px Georgia}
+#bakery,#gear{background:#efe5d7}
+#gear:before,footer:before{display:none}
+#visit{background:var(--ink);color:var(--paper);padding:6vw var(--pad) 2vw}
+#locations button{border-color:#ffd4da75}
+#locations button[aria-pressed=true]{background:var(--rose);color:var(--ink)}
+.atlas{display:grid;grid-template-columns:1.3fr 1fr;gap:3vw}
+.district,.place{position:relative;overflow:hidden;border:1px solid #fff2;border-radius:24px;background:#3c0916}
+#map,#map .plan{position:absolute;width:100%;height:100%;inset:0;transition:scale .4s;stroke:none}
+#map .mark{position:absolute;left:50%;top:52%;translate:-50% -100%;width:32%;filter:drop-shadow(0 1px 1px #ffdfd7)}
+#zoom,.district small{position:absolute;right:16px;top:16px;border-radius:10px;overflow:hidden;background:var(--ink)}
+#zoom button{width:42px;height:42px;font-size:19px;border-bottom:1px solid #fff2}
+#zoom button:disabled{opacity:.38}
+.district small{top:auto;right:auto;bottom:15px;left:15px;padding:10px 14px;font-weight:400}
+.place img{width:100%;height:clamp(170px,16vw,320px);object-fit:cover}
+#address{padding:2.2vw 3vw}
+#address p{color:#f5d7cd;margin-bottom:14px}
+#address small,.contacts a,#address a{color:var(--rose)}
+footer{padding-top:4vw}
+.word .mark{width:clamp(250px,45vw,760px);margin:auto;filter:brightness(0) saturate(100%) invert(75%) sepia(20%) saturate(780%) hue-rotate(295deg)}
+#panel h2{font-size:29px}
+#panel .cta{background:var(--ink);color:white}
+#panel>img,.line img{object-fit:contain}
+@media(max-width:950px){
+  .tools{gap:10px}header nav{gap:1.7vw}
+  .copy{padding-left:8vw}
+  .actions a{padding:11px 18px}
+  .mark{width:100px}
+}
+@media(max-width:720px){
+  header{padding-top:4px}
+  header nav{font-size:12px;gap:3px;white-space:nowrap}
+  .mark{width:94px}
+  .photo{aspect-ratio:1.42}
+  .halo{inset:10% 18% 6%;outline-offset:6px}
+  .hero[data-slide] .photo #cover{left:15%;top:8%;height:86%}
+  #prev,#next{top:33vw;width:34px;height:34px}
+  #prev{left:3vw}#next{right:3vw}
+  .copy{padding:24px var(--pad) 10px}
+  .controls{position:absolute;top:13px;right:4vw;font-size:10px;margin-top:0;gap:7px}
+  .controls #pos,.controls .track{display:block}.controls .track{width:38px}
+  .controls #play{font-size:12px}
+  h1{font-size:13vw;margin:20px 0}
+  #feature h3{font-size:16px}
+  #feature p{font-size:14px;min-height:3.6em;margin:5px 0 8px}
+  .actions{justify-content:start;gap:24px}
+  .ribbon div{font-size:20px}
+  #roast>div,#address{padding:28px var(--pad)}
+  #roast>img{scale:1.05;translate:none}
+  #visit{padding-top:38px}
+  #locations button{font-size:12px;padding:10px}
+  .atlas{grid-template-columns:1fr}
+  .district{height:330px}
+  .district small{font-size:10px}
+  .paper .filters button{padding-inline:10px}
+  #gear h2,#beans h2,h2{font-size:12vw}
+  .word .mark{width:72vw}
+}
+@media(max-width:370px){header nav{font-size:11px}.copy .label{font-size:8px}.controls .track{width:20px}.actions{gap:16px}}
+#map .mark{filter:drop-shadow(0 0 3px #ffdac8) drop-shadow(0 0 6px #ffdac8)}
+@media(hover:hover){header a:hover,.story a:hover,footer a:hover{color:#a04859}#roast a:hover,footer a:hover{color:#fff}}
+
+@font-face{
+  font-family:'Poppins';
+  src:url(assets/poppins-black-italic.ttf) format('truetype');
+  font-weight:900;
+  font-style:italic;
+  font-display:swap;
+}
+#feature h1{
+  font:italic 900 8.65vw/.91 'Poppins',Arial,sans-serif;
+  text-transform:uppercase;
+  color:#62001f;
+  letter-spacing:-.04em;
+  word-spacing:.015em;
+  margin:.26em 0 .34em;
+}
+#feature h1 em{font:inherit}
+@media(max-width:720px){
+  #feature h1{font-size:10.3vw;line-height:1.08;margin:16px 0}
+}

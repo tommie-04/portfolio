@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>offset Coffee Roasters</title>
+<link rel="preload" href="assets/poppins-black-italic.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="catalog.js" defer></script>
+<script src="shop.js" defer></script>
+<link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="language.css">
+<script src="language.js" defer></script>
+<link rel="stylesheet" href="cookies.css">
+<script src="cookies.js" defer></script>
+</head>
+<body id="top">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<defs><filter id="ink" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.29 0 0 0 0 0.057 0 0 0 0 0.114 1.6 0 0 0 -0.49"/></filter></defs>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7ZM8 9V6a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+</svg>
+<header>
+<a class="logo" href="#top"><span class="mark" role="img" aria-label="offset"></span></a>
+<nav><a href="#roast" data-en="Story">品牌</a><a href="#menu" data-en="Menu">菜单</a><a href="#bakery" data-en="Bakery">烘焙</a><a href="#beans" data-en="Beans">咖啡豆</a><a href="#gear" data-en="Goods">周边</a><a href="#visit" data-en="Visit">门店</a><a href="#contact" data-en="Contact">联系</a></nav>
+<div class="tools"><button id="cart"><svg><use href="#bag"/></svg><span id="count">0</span></button>    <div class="u267"><button type="button" class="u267-gb" aria-haspopup="listbox" aria-expanded="false"><svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 7h11M7 1.5c1.8 1.6 1.8 9.4 0 11M7 1.5c-1.8 1.6-1.8 9.4 0 11" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span class="u267-cd">中</span></button><div class="u267-dd" role="listbox" aria-label="Choose language"></div></div></div></header>
+<main>
+<section class="hero"><button class="circle" id="prev" aria-label="上一款"><svg><use href="#arrow"/></svg></button>
+<button class="circle" id="next" aria-label="下一款"><svg><use href="#arrow"/></svg></button>
+
+<div class="copy">
+<div class="label"><i></i><span data-en="SEASONAL PICKS">本季精选　/　SEASONAL PICKS</span></div>
+<div id="feature" aria-live="off"></div>
+<div class="controls">
+<span id="pos"></span><div class="track"><div></div></div>03<button id="play"></button>
+</div>
+</div>
+<div class="photo">
+<div class="halo"></div><img id="cover" src="assets/salt.webp" alt="海盐奶盖拿铁">
+
+</div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div></div></div>
+
+<section class="story" id="roast">
+<img loading="lazy" src="assets/craft.webp" alt="OFFSET · Roastery">
+<div><div class="label"><i></i> OUR STORY</div><h2>A little<br><em>off centre.</em></h2>
+<h3 data-en="Our name comes from the print shop.">名字里，藏着一间印刷铺。</h3>
+<p data-en="Offset is a way of printing. We borrowed its name and looped the two f’s beneath the line, like a flourish on a hand-pulled poster. Our four coffee bags tell four stories in ink, from the morning sun over Minas to the terraced slopes of Yunnan.">offset 是一种印刷方式。我们借来这个名字，让两个 f 的尾笔向下回环，像手印海报的第一行。四款豆袋，各有一种主色，从米纳斯的朝阳，画到云南山间的梯田。</p>
+<p data-en="On Tuesdays and Fridays we roast in small batches, then taste the same coffee hot and cool. The notes we both remember go on the menu.">每周二和周五，我们小批量开炉。同一杯咖啡，从热喝到凉，两个人都记得的那一味，才写进菜单。</p>
+<a href="#beans" data-en="Meet the four origins ↗">看看四款产地画 ↗</a></div></section>
+<section id="menu" class="catalog">
+<div class="paper">
+<div class="printhead">offset coffee roasters <b>✦</b> EST. 2024</div>
+<h2>House Menu</h2><div class="cn" data-en="COFFEE · DRINKS · BAKERY">咖 啡 · 饮 品 · 烘 焙</div>
+<div class="filters"></div>
+<button class="roll"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h.1M16 8h.1M12 12h.1M8 16h.1M16 16h.1" stroke-width="3"/></svg><span data-en="Surprise me">随心挑一款</span></button>
+<div id="drinks"></div>
+<div class="printhead">FRESHLY BREWED <b>✦</b> CNY</div>
+</div></section>
+<section class="catalog" id="bakery"><h2>From the oven<span data-en="Bread & cakes">面包与蛋糕</span></h2>
+<p class="intro" data-en="Croissants shatter into flakes at breakfast. By three, we swap butter for burnt sugar and share a slice of Basque cheesecake with a cold brew.">早晨的第一只可颂，轻轻一掰，碎屑就落了满盘。到了三点，把巴斯克切厚一点，焦糖边配一口冷萃。</p>
+<div class="grid" id="pastries"></div></section>
+<section class="catalog" id="beans">
+<div class="sectionHead"><h2>Fresh beans<span data-en="Single origins">自烘咖啡豆</span></h2><small data-en="Roasted weekly · Ground to order">每周新鲜烘焙 · 可选研磨度</small></div>
+<div class="grid" id="bags"></div></section>
+
+<section class="catalog" id="gear"><h2>Objects<span data-en="Coffee blossom collection">咖啡花系列 · 生活周边</span></h2>
+<p class="intro" data-en="We took a single coffee blossom from the Ethiopia print and drew it again in fine lines. On canvas it unfolds across the bag. On a cup, it fits between two fingers.">从埃塞俄比亚豆袋的版画上，取下一枝咖啡花。把它放大，花叶铺满半只帆布袋；收细线条，刚好落在握杯的两指之间。</p>
+<div id="goods" class="grid"></div></section>
+<section id="visit"><h2>Visit us.</h2><div id="locations" class="filters"></div>
+<div class="atlas"><div class="district">
+<div id="map"></div>
+<div id="zoom"><button>+</button><button>−</button><button>◎</button></div>
+<small data-en="Illustrated neighbourhood · Not to scale">街区示意 · 非等比例</small></div>
+<div class="place"><img id="shopPhoto" src="assets/store.webp" alt=""><div id="address" aria-live="polite"></div></div></div>
+</section>
+</main>
+<footer id="contact">
+<div class="row"><h2>Let’s brew!</h2><a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></div>
+<div class="contacts">
+<div><span data-en="Hello">联系我们 / Hello</span><a href="mailto:hello@offset.example">hello@offset.example ↗</a></div>
+<div><span data-en="Collabs">品牌合作 / Collabs</span><a href="mailto:studio@offset.example">studio@offset.example ↗</a></div>
+<div><span data-en="Wholesale">咖啡豆批发 / Wholesale</span><a href="mailto:beans@offset.example">beans@offset.example ↗</a></div>
+</div>
+<div class="word"><span class="mark" role="img" aria-label="offset"></span></div>
+<div class="row"><small>© offset coffee roasters</small><button id="cookieSettings" data-en="Cookie settings" aria-controls="cookies" aria-expanded="false">Cookie 设置</button><span data-en="Shanghai · Shenzhen · Guangzhou">上海 · 深圳 · 广州</span></div>
+</footer>
+<dialog aria-labelledby="title"><button id="close" class="circle" aria-label="关闭">×</button><div id="panel"></div></dialog>
+<div id="toast" role="status"></div>
+<div class="u409" id="cookies" hidden>
+  <div class="u409-wrap">
+    <section class="u409-card" aria-labelledby="cookieTitle">
+      <div class="u409-main">
+        <b id="cookieTitle" class="u409-t">Mind if we use cookies?</b>
+        <span class="u409-s">Only to make your visit better.</span>
+        <div class="u409-act"><button type="button" class="u409-ess">Essential only</button><button type="button" class="u409-ok">Allow</button></div>
+      </div>
+      <div class="u409-pill" aria-hidden="true"><span>Thanks</span></div>
+    </section>
+    <span class="u409-ck" aria-hidden="true"></span>
+    <span class="u409-crs" aria-hidden="true"></span>
+  </div>
+  <p class="u409-live" role="status"></p>
+</div>
+
+</body></html>
