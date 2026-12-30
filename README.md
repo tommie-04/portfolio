@@ -1,7 +1,12 @@
 # Tommie's Portfolio
+
+[简体中文](#简体中文) · **[English](#english)**
+
+## 简体中文
+
 欢迎来到我的个人作品集。
 
-**[在线体验 Agent Island ↗](https://tommie-04.github.io/portfolio/agent-island/)　·　[在线体验 offset coffee↗](https://tommie-04.github.io/portfolio/)**
+**[在线体验 Agent Island ↗](https://tommie-04.github.io/portfolio/agent-island/)　·　[在线体验 offset Coffee ↗](https://tommie-04.github.io/portfolio/)**
 
 ## 01　offset · Coffee & Bakery
 
@@ -32,7 +37,7 @@ https://github.com/tommie-04/portfolio/tree/main/skills/onepage-brand
 
 ### [Agent Island Desktop · macOS 桌宠 ↗](https://github.com/tommie-04/agent-island-desktop)
 
-喜欢这座小岛，也欢迎把它搬到 Mac 桌面上。空闲时，居民会串门、喝茶，风车在花丛边转动。接入 Codex 后，小岛会跟随工具调用、子任务和本轮结束等事件做出反应。桌宠无需额外的模型 API Key。
+喜欢这座小岛，也欢迎把它搬到 Mac 桌面上。空闲时，居民会串门、喝茶，风车在花丛边转动。在 Codex 里审核并信任桌宠的 Hooks 后，小岛会跟随工具调用、子任务和本轮结束等事件做出反应。桌宠无需额外的模型 API Key。
 
 [前往独立仓库查看预览和安装说明](https://github.com/tommie-04/agent-island-desktop) · [交给 Agent 安装](https://github.com/tommie-04/agent-island-desktop/blob/main/INSTALL_FOR_AGENTS.md)
 
@@ -42,5 +47,53 @@ https://github.com/tommie-04/portfolio/tree/main/skills/onepage-brand
 
 ```text
 请安装这个 Skill，帮我制作一个可交互的 3D 小镇，让访客看见多个 Agent 如何分工、交接和汇总结果，并能在 Trace 视图查看和重放任务。
+https://github.com/tommie-04/portfolio/tree/main/skills/agent-island
+```
+
+---
+
+## English
+
+[简体中文 ↑](#简体中文) · **[Explore Agent Island ↗](https://tommie-04.github.io/portfolio/agent-island/)** · **[Visit offset Coffee ↗](https://tommie-04.github.io/portfolio/)**
+
+Welcome to my portfolio. Both projects run in your browser. Each comes with a Skill you can give your coding agent to build something of your own.
+
+## 01　offset · Coffee & Bakery
+
+**[Explore the one-page website ↗](https://tommie-04.github.io/portfolio/)** · [Source code](projects/coffee/)
+
+[![Preview of the offset Coffee & Bakery homepage](projects/coffee/preview.jpg)](https://tommie-04.github.io/portfolio/)
+
+Scroll from seasonal drinks and fresh bakes to the neighborhood cafés that serve them. I designed offset to tell a brand story while keeping everyday details like prices, opening hours, and locations easy to find.
+
+### Install the Onepage Brand Skill
+
+Copy this prompt into your coding agent.
+
+```text
+Install this Skill and follow its workflow to build a single-page website for my brand.
+https://github.com/tommie-04/portfolio/tree/main/skills/onepage-brand
+```
+
+## 02　Agent Island
+
+**[Watch the agents work together ↗](https://tommie-04.github.io/portfolio/agent-island/)** · [Source code and setup](projects/agent-island/) · [Read the Skill](skills/agent-island/SKILL.md)
+
+[![Agent Island showing several characters working on a travel plan](projects/agent-island/preview.jpg)](https://tommie-04.github.io/portfolio/agent-island/)
+
+Select **给小岛派任务** (Give the island a task) and choose a preset. Try the Tokyo trip, then open **Trace View** to see where the itinerary and budget calculations come together. The presets work without an account or API key. To ask your own question, choose **接入模型 API** and enter your own key. Replaying a run uses its saved events without making new model calls.
+
+### [Agent Island Desktop for macOS ↗](https://github.com/tommie-04/agent-island-desktop#english)
+
+Bring the island to your Mac desktop. While the windmill turns, villagers visit their neighbors and take tea breaks. Once you review and trust the app’s hooks in Codex, the characters react to tool calls, subagent activity, and the end of each turn. The companion needs no extra model API key.
+
+[Preview and installation guide](https://github.com/tommie-04/agent-island-desktop#english) · [Ask your agent to install it](https://github.com/tommie-04/agent-island-desktop#ask-your-agent-to-install-it)
+
+### Install the Agent Island Skill
+
+Copy this prompt into your coding agent.
+
+```text
+Install this Skill and help me build an interactive 3D village where visitors can watch agents divide tasks, hand off work, and combine results. Include a Trace view for inspecting and replaying each run.
 https://github.com/tommie-04/portfolio/tree/main/skills/agent-island
 ```
