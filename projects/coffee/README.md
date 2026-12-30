@@ -2,13 +2,11 @@
 
 A bilingual, single-page concept for an independent coffee roaster. Built with HTML, CSS and vanilla JavaScript. Open index.html directly or serve the folder as a static site.
 
-![Seasonal coffee](preview.jpg)
+**[Open the live website ↗](https://tommie-04.github.io/portfolio/)**
 
 ## Design
 
 The supplied lowercase wordmark appears across the site, with a burgundy and rose palette. Four kraft-paper prints introduce the coffee origins. A coffee blossom connects the Ethiopia print with the ceramics and textiles.
-
-[Mobile](mobile.jpg) · [Menu](menu.jpg) · [Origins](origins.jpg) · [Objects](objects.jpg) · [Store illustration](visit.jpg)
 
 ## Interaction
 
@@ -26,5 +24,3 @@ index.html structures the page. style.css and brand.css define layout and identi
 The three seasonal headings use locally hosted Poppins Black Italic. See assets/Poppins-OFL.txt for its license.
 
 The footer opens the bilingual Cookie settings card, adapted from Lucian UX/UI Prompt #409 by Seokwoooo (MIT). No analytics or third-party cookie service is included. By default visitors see no automatic request. For a future optional service, add data-request-cookies to the html element or call window.offsetCookies.request() after cookies.js loads. The card remembers the visitor's choice in localStorage where available. Read window.offsetCookies.choice (null, "ess", "all") and listen for the window event "offset:consent" (event.detail is the new choice). Integrate the service separately, starting only on "all" and stopping it on withdrawal. Update the purpose copy to match the service.
-
-[Matcha Latte](matcha-preview.jpg) · [Cookie settings](cookie-preview.jpg)

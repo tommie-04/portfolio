@@ -2,9 +2,7 @@
 
 欢迎来到我的个人作品集。这里的所有作品都由我在 GPT-6.3 Astra 的辅助下完成。第一个作品是 **offset**，一张从当季咖啡一路逛到街角门店的单页品牌广告。我把制作这张网页的过程整理成了一个 Skill。如果你也想为自己的品牌做一个可以一页逛到底的网站，欢迎按下方指引试一试。
 
-[![offset · Coffee & Bakery — 首页预览](projects/coffee/preview.jpg)](projects/coffee/)
-
-[查看项目与源码](projects/coffee/) · [手机预览](projects/coffee/mobile.jpg) · [牛皮纸菜单](projects/coffee/menu.jpg) · [门店地图](projects/coffee/visit.jpg)
+**[在线体验 offset · Coffee & Bakery ↗](https://tommie-04.github.io/portfolio/)**　·　[查看源码](projects/coffee/)
 
 ## 安装
 
