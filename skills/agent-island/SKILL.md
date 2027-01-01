@@ -5,7 +5,20 @@ description: Build or adapt an interactive 3D visualization of multi-agent work 
 
 # Agent Island
 
-Start from the user's workflow. Choose a question whose answer changes the work graph. For example, compare a route request with the same route plus a budget. Use the extra cost calculation to demonstrate where a parallel branch joins the itinerary.
+Build a runnable browser demo that makes a user's workflow legible as a small 3D workspace. Unless the user asks for production integration, keep the default experience standalone: labeled preset tasks, a local run log, optional model access, and replay that makes no network calls.
+
+## Deliver
+
+- A working page with an overview camera, a task timeline, inspectable roles and handoffs, and a Trace view.
+- Example runs that cover one linear request and one branching request whose parallel work rejoins.
+- A short README with run and build commands, supported interactions, real versus simulated behavior, and known limits.
+- Source and a reproducible verification path. The default experience must not require a private API key.
+
+## Start from the user's workflow
+
+Read the supplied project, brief and assets first and keep the existing stack. Ask only for missing details that change the architecture, such as the target workflow, whether real model calls are in scope, or the deployment target. If those details are not supplied, start from a standalone browser demo with labeled preset tasks.
+
+Choose a question whose answer changes the work graph. For example, compare a route request with the same route plus a budget. Use the extra cost calculation to demonstrate where a parallel branch joins the itinerary.
 
 ## Model one run
 
@@ -28,4 +41,6 @@ Show independent work at the same time. Use a courier, envelope or visible hando
 - Test a malformed plan, cancellation, a rate limit and a question containing HTML. Confirm the next run starts clean.
 - Verify an overhead view, a zoomed work area and a narrow touch viewport. Test the built site under a nested URL when it will share a Pages site.
 
-For a starting implementation when available, see [the source project](https://github.com/tommie-04/portfolio/tree/main/projects/agent-island) and [the live island](https://tommie-04.github.io/portfolio/agent-island/). The project builds with npm ci and npm run build. Run node --test from its directory.
+## Reference
+
+For a starting implementation when available, see [the source project](https://github.com/tommie-04/portfolio/tree/main/projects/agent-island) and [the live island](https://tommie-04.github.io/portfolio/agent-island/). From the project directory, run `npm ci`, `node --test`, then `npm run build`; report failures and untested cases rather than treating the build as proof of the experience.
